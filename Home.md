@@ -6,4 +6,4 @@
 
 #### Contributing:
 - [Setting up the development enviorment 👷🏽‍](Setting-up-the-development-enviorment-👷🏽‍)
-- [Vimeo three.js player development](https://github.com/vimeo/vimeo-threejs-player/wiki)
+- [Vimeo three.js player development 🖼](https://github.com/vimeo/vimeo-threejs-player/wiki)

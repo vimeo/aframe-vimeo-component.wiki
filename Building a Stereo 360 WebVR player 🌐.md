@@ -14,3 +14,5 @@ Open the `examples/webvr-stereo.html` and change `id` in line 4 to your Vimeo vi
     <a-entity id="leftEye"></a-entity>
 </a-entity>
 ```
+
+Your stereo 360 WebVR player is now good to go, launch the Glitch live preview.
