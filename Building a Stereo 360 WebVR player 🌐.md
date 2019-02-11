@@ -1,0 +1,16 @@
+To get started building your own stereo 360 WebVR player, go to [Vimeo](https://vimeo.com/upload) and upload your 360 video. Next, remix our Glitch example:
+
+[Glitch badge]
+> For more on that see [Getting Started](Getting-Started-🚀)
+
+Next, generate your own Vimeo API token to access your videos. You can [generate the token here](https://vimeo-authy.herokuapp.com/auth/vimeo/webgl), and then copy and paste it into the *.env* file from the Glitch project file browser.
+
+Open the `examples/webvr-stereo.html` and change `id` in line 4 to your Vimeo video id, it should something like:
+```html
+<a-entity vimeo="id: vimeo_video_id;
+                   leftEye:#leftEye;
+                   rightEye:#rightEye;">
+    <a-entity id="rightEye"></a-entity>
+    <a-entity id="leftEye"></a-entity>
+</a-entity>
+```
