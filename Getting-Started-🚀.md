@@ -8,7 +8,9 @@ To get started, pick the option the best suits your needs. If you are not sure w
 #### Using Glitch:
 Getting started with Glitch is simple. First Remix the Glitch example:
 
-[Glitch Remix badge]
+<a href="https://glitch.com/edit/#!/remix/aframe-vimeo-component">
+<img src="https://cdn.glitch.com/2bdfb3f8-05ef-4035-a06e-2043962a3a13%2Fremix-button.svg?1504724691606" alt="Glitch remix badge" aria-label="remix" width="124" />
+</a>
 
 Next, generate your own Vimeo API token to access your videos. You can [generate the token here](https://vimeo-authy.herokuapp.com/auth/vimeo/webgl), and then copy and paste it into the *.env* file from the Glitch project file browser.
 
@@ -17,8 +19,6 @@ Next, pick one of the examples you would like to use in `examples/`. If you are 
    <a-entity vimeo="id: vimeo_video_id">
  ```
  Launch the live Glitch website and you should see the player with your video 👏
-
-Having issues?  ask on [StackOverflow](https://stackoverflow.com/questions/ask/?tags=vimeo)
 
 #### Using the Github repository:
 The Github repository uses `yarn` to manage dependencies, so the first thing you would want to do is go ahead and [install it on your system](https://yarnpkg.com/en/docs/install).
