@@ -1,0 +1,1 @@
+For questions and support, [open a Github issue](https://github.com/vimeo/aframe-vimeo-component/issues/new).
